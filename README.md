@@ -29,11 +29,17 @@ Voici les grandes étapes que j'ai suivies pour mettre en place cette solution :
 - Développement des Routes : Mise en place des points de terminaison (Endpoints) pour les actions suivantes : 
 
 -POST /api/articles Créer un nouvel article
+
 -GET /api/articles Récupérer tous les articles
+
 -GET /api/articles/:id Récupérer un article par son ID
+
 -GET /api/articles/search Rechercher par titre (ex: ?q=titre)
+
 -PUT /api/articles/:id Modifier un article existant
+
 -DELETE /api/articles/:id Supprimer un article
+
 
 **Validation et Bonnes Pratiques
 
@@ -49,11 +55,11 @@ Séparation : Le projet respecte l'architecture MVC (Modèles, Vues/Routes, Cont
 *prerequis: assurez vous d'avoir node.js installer sur votre machine
 
 *installation: cloner ou extraie le zip puis installer les dependances :
-  - nmp install
+ nmp install
 
 *lancement du serveur: entrer node src/app.js
 
-leserveur  demarrera sur:
+le serveur  demarrera sur:
 http://localhost:3000
 
 
@@ -62,4 +68,7 @@ http://localhost:3000
 
 Une fois le serveur lancé,la documentation interactive est disponible à l'addresse:
 http://localhost:3000/api-docs
+
 # tp22-api-BACKEND
+
+Auteur: noubissie yvana brenda
